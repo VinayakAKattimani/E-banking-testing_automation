@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="MyTestPackageSuite">
+    <test name="PackageTest">
+        <packages>
+            <package name="EBankingProjectWithGuru99" />
+        </packages>
+    </test>
+</suite>
